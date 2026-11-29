@@ -39,9 +39,10 @@
 
     const legsHtml = legs.filter(l => l.nights > 0).map(l => {
       const hs = hotelsForLeg(l.id);
+      const firstLabel = hotelLabelForDate(l.startDate);
       const hotelText = hs.length
         ? hs.map(h => h.short).join(' → ')
-        : hotelLabelForDate(l.startDate);
+        : (firstLabel !== '未预订' ? firstLabel : (l.hotel || '未预订'));
       return `
         <div class="city-leg">
           <span class="city-leg-dates">${planDateRange(l.startDate, l.endDate)}</span>

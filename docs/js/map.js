@@ -36,7 +36,7 @@ function initMap() {
   thailandLayer = L.layerGroup();
 
   // China route, in travel order (Shenzhen → … → Shenzhen again)
-  const chinaRoute = ['shenzhen', 'chongqing', 'chengdu', 'beijing', 'shanghai', 'suzhou', 'shanghai', 'shenzhen']
+  const chinaRoute = ['shenzhen', 'chongqing', 'chengdu', 'beijing', 'shanghai', 'hangzhou', 'shanghai', 'shenzhen']
     .map(coords).filter(Boolean);
   L.polyline(chinaRoute, {
     color: '#6366f1', weight: 3, opacity: 0.7, dashArray: '10, 8',
@@ -188,7 +188,7 @@ function buildAtlas() {
   const journey = [
     auckland, hongkong,
     coords('shenzhen'), coords('chongqing'), coords('chengdu'),
-    coords('beijing'), coords('dalian'), coords('shanghai'), coords('suzhou'),
+    coords('beijing'), coords('dalian'), coords('shanghai'), coords('hangzhou'),
     coords('shanghai'), coords('shenzhen'),
     hongkong, auckland,
   ];

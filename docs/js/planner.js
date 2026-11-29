@@ -41,9 +41,10 @@ function initPlanner() {
     const hotels = hotelsForLeg(leg.id);
     const conn = connectionForLeg(leg.id);
 
+    const firstLabel = days.length ? hotelLabelForDate(days[0].date) : '';
     const hotelSummary = hotels.length
       ? hotels.map(h => h.short).join(' → ')
-      : (days.length ? hotelLabelForDate(days[0].date) : '未预订');
+      : (firstLabel && firstLabel !== '未预订' ? firstLabel : (leg.hotel || '未预订'));
 
     const hotelsHtml = hotels.length ? `
       <div class="leg-hotels">

@@ -3,7 +3,7 @@ window.PRICES_DATA = [
     "source": "tripcom",
     "origin": "Shenzhen",
     "dest": "Chongqing",
-    "depart_date": "2026-12-08",
+    "depart_date": "2026-12-07",
     "airline": "Shenzhen Airlines",
     "flight_number": "ZH9531",
     "price_cny": "780",
@@ -12,14 +12,14 @@ window.PRICES_DATA = [
     "depart_time": "08:20",
     "arrive_time": "10:30",
     "url": "https://www.trip.com",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
     "source": "chinarail",
     "origin": "Shenzhen",
     "dest": "Chongqing",
-    "depart_date": "2026-12-08",
+    "depart_date": "2026-12-07",
     "airline": "G",
     "flight_number": "G2924",
     "price_cny": "720",
@@ -28,7 +28,7 @@ window.PRICES_DATA = [
     "depart_time": "07:12",
     "arrive_time": "14:22",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -44,7 +44,7 @@ window.PRICES_DATA = [
     "depart_time": "08:00",
     "arrive_time": "09:30",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -60,7 +60,7 @@ window.PRICES_DATA = [
     "depart_time": "07:30",
     "arrive_time": "08:40",
     "url": "https://www.trip.com",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -76,7 +76,7 @@ window.PRICES_DATA = [
     "depart_time": "10:00",
     "arrive_time": "11:30",
     "url": "https://www.trip.com",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -92,7 +92,7 @@ window.PRICES_DATA = [
     "depart_time": "07:00",
     "arrive_time": "12:00",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -108,7 +108,7 @@ window.PRICES_DATA = [
     "depart_time": "13:10",
     "arrive_time": "15:10",
     "url": "https://www.trip.com",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -124,7 +124,7 @@ window.PRICES_DATA = [
     "depart_time": "07:05",
     "arrive_time": "17:05",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -140,7 +140,7 @@ window.PRICES_DATA = [
     "depart_time": "08:00",
     "arrive_time": "11:00",
     "url": "https://www.trip.com",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -156,7 +156,23 @@ window.PRICES_DATA = [
     "depart_time": "06:55",
     "arrive_time": "14:25",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
+    "currency": "CNY"
+  },
+  {
+    "source": "chinarail",
+    "origin": "Shanghai",
+    "dest": "Hangzhou",
+    "depart_date": "2027-01-04",
+    "airline": "G",
+    "flight_number": "G7301",
+    "price_cny": "73",
+    "stops": "0",
+    "duration_min": "60",
+    "depart_time": "09:00",
+    "arrive_time": "10:00",
+    "url": "https://www.12306.cn",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -172,7 +188,7 @@ window.PRICES_DATA = [
     "depart_time": "08:10",
     "arrive_time": "10:40",
     "url": "https://www.trip.com",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -188,23 +204,23 @@ window.PRICES_DATA = [
     "depart_time": "07:20",
     "arrive_time": "14:30",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
     "source": "chinarail",
-    "origin": "Suzhou",
+    "origin": "Hangzhou",
     "dest": "Shanghai",
-    "depart_date": "2027-01-02",
+    "depart_date": "2027-01-06",
     "airline": "G",
-    "flight_number": "G7091",
-    "price_cny": "40",
+    "flight_number": "G7306",
+    "price_cny": "73",
     "stops": "0",
-    "duration_min": "25",
-    "depart_time": "09:40",
-    "arrive_time": "10:05",
+    "duration_min": "60",
+    "depart_time": "08:30",
+    "arrive_time": "09:30",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   },
   {
@@ -220,7 +236,7 @@ window.PRICES_DATA = [
     "depart_time": "14:12",
     "arrive_time": "14:32",
     "url": "https://www.12306.cn",
-    "timestamp": "2026-11-28T15:54:09",
+    "timestamp": "2026-11-29T16:27:56",
     "currency": "CNY"
   }
 ];
