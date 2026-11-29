@@ -300,7 +300,7 @@ const TRIP = {
         'Harry Potter: Forbidden Forest (哈利波特禁忌森林)',
         'Shenzhen Bay MixC (深圳湾万象城) & 欢乐海岸',
       ],
-      notes: 'Start and finish of the China leg. Two quiet recovery days on arrival, then four packed days in Futian on the way home.',
+      notes: 'Start and finish of the China leg. One quiet recovery day on arrival, then four packed days in Futian on the way home.',
     },
     {
       id: 'chongqing',
@@ -320,7 +320,7 @@ const TRIP = {
         '观音桥 “我在重庆” 大屏',
         '重庆动物园 & 罗汉寺',
       ],
-      notes: 'Five nights in Jiefangbei — rivers, cable cars, hotpot, and the 816 nuclear plant day trip to Fuling.',
+      notes: 'Six nights in Jiefangbei — rivers, cable cars, hotpot, the 816 nuclear plant day trip to Fuling and the Saturday drone show.',
     },
     {
       id: 'chengdu',
@@ -407,7 +407,7 @@ const TRIP = {
       image: 'https://images.unsplash.com/photo-1506158669146-619067262a00?w=800&q=80',
       weather: { temp: '1–9°C', season: 'Winter · Jan', icon: '🌤️' },
       activities: [
-        '上海迪士尼乐园 — two days',
+        '上海迪士尼乐园 — full day (1/2)',
         '城隍庙 & 豫园',
         '上海博物馆',
         '中华艺术宫 (Pudong)',
@@ -435,7 +435,7 @@ const TRIP = {
       hotel: 'Shenzhen · Futian',
       tags: ['Arrival', 'Rest', 'Tech'],
       transport: { from: 'Hong Kong (arrival)', mode: '🛬', duration: 'ETA 6 pm' },
-      notes: 'Auckland → Hong Kong → Shenzhen, then two recovery days with 华强北 and the “Shenzhen Eye”.',
+      notes: 'Auckland → Hong Kong → Shenzhen, then one easy day on 华强北 before flying to Chongqing.',
     },
     {
       id: 'chongqing',
@@ -891,7 +891,7 @@ const TRIP = {
         estimatedMin: 10,
         estimatedMax: 60,
         unit: '/ site',
-        note: 'Two Disneyland days, Universal Studios Beijing, 816 plant and the Harry Potter forest drive this.',
+        note: 'Disneyland (1/2), Universal Studios Beijing, 816 plant and the Harry Potter forest drive this.',
       },
       {
         name: '� Christmas split',
