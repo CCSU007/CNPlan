@@ -24,9 +24,9 @@ from datetime import datetime
 LEGS = [
     # ── Domestic only (within China) — international legs excluded per user preference ──
 
-    # ── Shenzhen → Chongqing (7 Dec) ──
-    ("tripcom", "Shenzhen", "Chongqing", "2026-12-07", "Shenzhen Airlines", "ZH9531", 780, 0, 130, "08:20", "10:30", "https://www.trip.com"),
-    ("chinarail", "Shenzhen", "Chongqing", "2026-12-07", "G", "G2924", 720, 0, 430, "07:12", "14:22", "https://www.12306.cn"),
+    # ── Shenzhen → Chongqing (8 Dec) ──
+    ("tripcom", "Shenzhen", "Chongqing", "2026-12-08", "Shenzhen Airlines", "ZH9531", 490, 0, 130, "17:05", "19:30", "https://www.trip.com"),
+    ("chinarail", "Shenzhen", "Chongqing", "2026-12-08", "G", "G2924", 720, 0, 430, "07:12", "14:22", "https://www.12306.cn"),
 
     # ── Chongqing → Chengdu (13 Dec, classic G-train leg) ──
     ("chinarail", "Chongqing", "Chengdu", "2026-12-13", "G", "G8504", 154, 0, 90, "08:00", "09:30", "https://www.12306.cn"),
@@ -41,18 +41,18 @@ LEGS = [
     ("chinarail", "Dalian", "Shanghai", "2026-12-30", "G", "G1254", 690, 0, 600, "07:05", "17:05", "https://www.12306.cn"),
 
     # ── Chengdu → Beijing (19 Dec) ──
-    ("tripcom", "Chengdu", "Beijing", "2026-12-19", "Air China", "CA4101", 1150, 0, 180, "08:00", "11:00", "https://www.trip.com"),
+    ("tripcom", "Chengdu", "Beijing", "2026-12-19", "Air China", "CA4101", 1516, 0, 165, "19:30", "22:15", "https://www.trip.com"),
     ("chinarail", "Chengdu", "Beijing", "2026-12-19", "G", "G88", 860, 0, 450, "06:55", "14:25", "https://www.12306.cn"),
 
-    # ── Shanghai → Hangzhou (4 Jan) ──
-    ("chinarail", "Shanghai", "Hangzhou", "2027-01-04", "G", "G7301", 73, 0, 60, "09:00", "10:00", "https://www.12306.cn"),
+    # ── Shanghai → Hangzhou (31 Dec) ──
+    ("chinarail", "Shanghai", "Hangzhou", "2026-12-31", "G", "G7301", 73, 0, 60, "09:00", "10:00", "https://www.12306.cn"),
 
-    # ── Shanghai → Shenzhen (6 Jan, after the Hangzhou train back) ──
-    ("tripcom", "Shanghai", "Shenzhen", "2027-01-06", "China Eastern", "MU5331", 720, 0, 150, "08:10", "10:40", "https://www.trip.com"),
+    # ── Shanghai → Shenzhen (6 Jan, 17:15 flight) ──
+    ("tripcom", "Shanghai", "Shenzhen", "2027-01-06", "China Eastern", "MU5331", 1016, 0, 155, "17:15", "19:50", "https://www.trip.com"),
     ("chinarail", "Shanghai", "Shenzhen", "2027-01-06", "G", "G1139", 860, 0, 430, "07:20", "14:30", "https://www.12306.cn"),
 
-    # ── Hangzhou → Shanghai (6 Jan, then fly to Shenzhen) ──
-    ("chinarail", "Hangzhou", "Shanghai", "2027-01-06", "G", "G7306", 73, 0, 60, "08:30", "09:30", "https://www.12306.cn"),
+    # ── Hangzhou → Shanghai (2 Jan, then fly to Shenzhen on 6 Jan) ──
+    ("chinarail", "Hangzhou", "Shanghai", "2027-01-02", "G", "G7306", 73, 0, 60, "09:30", "10:30", "https://www.12306.cn"),
 
     # ── Shenzhen → Hong Kong (10 Jan) ──
     ("chinarail", "Shenzhen", "Hong Kong", "2027-01-10", "G", "G5601", 75, 0, 20, "14:12", "14:32", "https://www.12306.cn"),
