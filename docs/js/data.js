@@ -197,7 +197,7 @@ const TRIP = {
     },
     {
       legId: 'chongqing',
-      date: '2026-12-08',
+      date: '2026-12-07',
       from: 'Shenzhen',
       to: 'Chongqing',
       best: '✈️ SZX → CKG ~2 h 10 (¥780)',
@@ -948,7 +948,7 @@ const TRIP = {
     'Beijing in December is cold (-8°C) but spectacular — pack thermal layers',
     'Christmas splits: one to Thailand, one to Dalian — book both outbound flights on 12/25',
     'Dalian in late December is well below freezing — thermals for that leg',
-    'Two Disneyland days (1/2 and 1/4) need tickets bought in advance',
+    'Disneyland day (1/2) needs tickets bought in advance',
     'Universal Studios Beijing sells out in winter holidays — book 12/23 early',
     'Download Alipay and WeChat Pay before arrival',
     'Get a VPN set up before arriving in China',
